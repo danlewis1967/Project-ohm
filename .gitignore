@@ -1,0 +1,6 @@
+node_modules/
+*.json.bak
+backups/
+certificates/
+Project-Ohm-backup-*.json
+.env
