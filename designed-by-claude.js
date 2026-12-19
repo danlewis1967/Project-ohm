@@ -3,6 +3,7 @@
    The choice is remembered on this device. Add ?look=claude or ?look=orig to a web address to force one.
    This file only sets a flag on the page and adds the switch and the brand badge. It never touches the app's own code or data. */
 (function(){
+  var CS=document.currentScript;
   var K='dbc-look',root=document.documentElement;
   function read(){try{return localStorage.getItem(K)}catch(e){return null}}
   function save(v){try{localStorage.setItem(K,v)}catch(e){}}
@@ -28,10 +29,10 @@
       '<button type="button" data-look="claude" aria-pressed="'+(look==='claude')+'"><span aria-hidden="true">\u2726</span> Designed by Claude</button>'+
       '<span id="dbcLive" class="dbc-sr" role="status"></span>';
     s.addEventListener('click',function(e){var b=e.target.closest('button[data-look]');if(b)set(b.getAttribute('data-look'))});
-    document.body.insertBefore(s,document.body.firstChild);
+    var sh=CS&&CS.getAttribute('data-strip');sh=sh&&document.querySelector(sh);if(sh)sh.insertBefore(s,sh.firstChild);else document.body.insertBefore(s,document.body.firstChild);
     var f=document.createElement('footer');f.className='dbc-foot';
     f.innerHTML='<span class="dbc-star" aria-hidden="true">\u2726</span><span><b>Designed by Claude</b><small>An independent redesign for Dan\u2019s AI Lab. Same app, same data, a calmer and clearer look.</small></span>';
-    var host=window.DBC_FOOT_HOST&&document.querySelector(window.DBC_FOOT_HOST);(host||document.body).appendChild(f);
+    var fh=(CS&&CS.getAttribute('data-foot'))||window.DBC_FOOT_HOST;var host=fh&&document.querySelector(fh);(host||document.body).appendChild(f);
     var h=document.querySelector('header');
     if(h){var p=document.createElement('span');p.className='dbc-badge';p.innerHTML='<span aria-hidden="true">\u2726</span> Designed by Claude';
       var a=h.querySelector('.acct');a?h.insertBefore(p,a):h.appendChild(p)}
