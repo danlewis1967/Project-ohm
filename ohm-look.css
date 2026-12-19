@@ -1,0 +1,24 @@
+/* Project Ohm, Designed by Claude look. Colours, type and shapes only. Forms, PDFs and saved records are untouched. */
+html[data-look=claude]{--navy:#1F1B18;--ink:#1F1B18;--muted:#5E5750;--line:#DDD5CB;--edge:#8C8379;--bg:#F6F2EC;--blue:#1C5DA6;--red:#B3261E;--amber:#6E4B00;--amberbg:#FFF1CF;--on:#1C5DA6;--dbc-card:#fff;--dbc-ink:#1F1B18;--dbc-bg:#F6F2EC;--dbc-line:#DDD5CB;--dbc-mut:#5E5750;--dbc-link:#164B87;--dbc-red:#1C5DA6;--dbc-focus:#1F5FBF}
+html[data-look=claude] body{font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px}
+html[data-look=claude] #top{background:var(--ink);border-bottom:4px solid var(--blue)}
+html[data-look=claude] #top nav a{border-radius:12px;color:#EDE6DC}
+html[data-look=claude] #top nav a.on{background:#F6F2EC;color:var(--ink)}
+html[data-look=claude] #top .ver{color:#CFC6BA}
+html[data-look=claude] #banner{background:#EAF1FB;border-bottom:2px solid #B9D2EE}
+html[data-look=claude] .btn{border-width:2px;border-radius:12px}
+html[data-look=claude] .btn:hover{background:#EFE7DC}
+html[data-look=claude] .btn.primary:hover{background:#164B87}
+html[data-look=claude] .card,html[data-look=claude] .tile{border-width:2px;border-radius:16px}
+html[data-look=claude] .card{border-color:var(--line)}
+html[data-look=claude] .tile{border-color:var(--edge)}
+html[data-look=claude] .tile:hover{background:#F2F6FC}
+html[data-look=claude] .row{border-width:2px;border-radius:12px}
+html[data-look=claude] input[type=text],html[data-look=claude] input[type=search],html[data-look=claude] input[type=email],html[data-look=claude] input[type=tel],html[data-look=claude] input[type=date],html[data-look=claude] input:not([type]),html[data-look=claude] textarea,html[data-look=claude] select{border-width:2px;border-radius:12px}
+html[data-look=claude] .chip{border-width:2px}
+html[data-look=claude] .tile b{color:var(--ink)}
+html[data-look=claude] .dbc-badge{display:none}
+html[data-look=claude] #top .brand::after{content:"\2726  Designed by Claude";display:inline-block;margin-left:12px;padding:3px 10px;border:2px solid #6b625a;border-radius:999px;font-size:13px;font-weight:700;color:#EDE6DC;white-space:nowrap}
+html[data-look=claude] .dbc-foot{margin:10px auto 100px;max-width:1000px}
+html[data-look=claude] .dbc-star{background:var(--blue)}
+html[data-look=claude]{color-scheme:light}
